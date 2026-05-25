@@ -18,10 +18,11 @@ const setLang = l => {
     document.getElementById('lb-en').classList.toggle('on', l === 'en');
     document.getElementById('lb-pl').classList.toggle('on', l === 'pl');
 
+    const currentYear = new Date().getFullYear();
     document.getElementById('footer-txt').textContent =
         l === 'pl'
-            ? `© ${new Date().getFullYear()} PerunIT Piotr Szerszeń · Wszelkie prawa zastrzeżone`
-            : `© ${new Date().getFullYear()} PerunIT Piotr Szerszeń · All rights reserved`;
+            ? `© ${currentYear} PerunIT Piotr Szerszeń · Wszelkie prawa zastrzeżone`
+            : `© ${currentYear} PerunIT Piotr Szerszeń · All rights reserved`;
 };
 
 /* ── Init ──────────────────────────────────────────── */
