@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PerunIT Piotr Szerszeń – Senior Full-Stack Engineer & Independent Software Consultant. Java, Spring Boot, Angular, Azure Cloud.">
+    <title>PerunIT · Piotr Szerszeń</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Raleway:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="storm-bg"></div>
+<div class="flash-overlay"></div>
+
+<!-- ─── HEADER ─────────────────────────────────────────── -->
+<header>
+    <a href="#" class="logo">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13 2 4.5 13.5H11L10 22 20.5 10H14Z"/>
+        </svg>
+        <span class="logo-text"><em>Perun</em>IT</span>
+    </a>
+    <div class="lang-switch">
+        <button class="lb" id="lb-en" onclick="setLang('en')">EN</button>
+        <button class="lb" id="lb-pl" onclick="setLang('pl')">PL</button>
+    </div>
+</header>
+
+<main>
+
+    <!-- ─── HERO ───────────────────────────────────────────── -->
+    <section class="wrap hero">
+        <svg class="bg-bolt" viewBox="0 0 100 200" fill="white">
+            <path d="M62 0 10 112H46L26 200 92 82H56Z"/>
+        </svg>
+
+        <p class="hero-eye"
+           data-en="Independent Software Consultant · Wrocław, Poland"
+           data-pl="Niezależny Konsultant IT · Wrocław, Polska"></p>
+
+        <h1 class="hero-name">Piotr Szerszeń</h1>
+
+        <p class="hero-brand">PerunIT</p>
+
+        <p class="hero-role"
+           data-en="Senior Full-Stack Engineer · 12+ years of commercial experience"
+           data-pl="Starszy Inżynier Full-Stack · 12+ lat doświadczenia komercyjnego"></p>
+
+        <div class="hero-divider"></div>
+
+        <p class="hero-tagline"
+           data-en="Crafting reliable, cloud-native software — from backend architecture to polished interfaces."
+           data-pl="Tworzę niezawodne oprogramowanie cloud-native — od architektury backendowej po dopracowane interfejsy."></p>
+
+        <div class="hero-cta">
+            <a href="#contact" class="btn-p"
+               data-en="⚡ Get in touch"
+               data-pl="⚡ Napisz do mnie"></a>
+            <a href="#skills" class="btn-g"
+               data-en="View skills →"
+               data-pl="Technologie →"></a>
+        </div>
+    </section>
+
+    <hr class="sep">
+
+    <!-- ─── ABOUT ──────────────────────────────────────────── -->
+    <section class="wrap" id="about">
+        <div class="sec-head rv">
+            <p class="sec-label" data-en="About" data-pl="O mnie"></p>
+            <h2 class="sec-title"
+                data-en="Built for the long run."
+                data-pl="Tworzę z myślą o przyszłości."></h2>
+            <div class="sec-rule"></div>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text rv">
+                <p data-en="I run PerunIT — my independent software consultancy based in Wrocław. Over 12+ years of commercial work I've delivered solutions across IoT for laboratory and medical instruments, fintech, transportation platforms, loyalty programs, and banking systems — both inside software houses and as part of product teams."
+                   data-pl="Prowadzę PerunIT — własną firmę konsultingową z siedzibą we Wrocławiu. Przez ponad 12 lat pracy komercyjnej dostarczałem rozwiązania w takich domenach jak IoT dla laboratoriów i sprzętu medycznego, fintech, platformy transportowe, systemy lojalnościowe i bankowość — zarówno w software house'ach, jak i w firmach produktowych."></p>
+                <p data-en="My current focus is cloud-native development with Azure, JDK 21, and Angular. I'm a certified Google Cloud Associate Engineer and have hands-on experience with GCP and AWS as well. I value quality over quantity — well-crafted, maintainable code over quick-and-dirty solutions."
+                   data-pl="Specjalizuję się w cloud-native development z Azure, JDK 21 i Angular. Posiadam certyfikat Google Cloud Associate Engineer oraz praktyczne doświadczenie z GCP i AWS. Stawiam jakość ponad ilość — czysty, utrzymywalny kod zamiast szybkich łatek."></p>
+                <p data-en="After hours I explore new JDK releases, cloud services, and side projects — currently building a digital goods store with Kotlin, Spring Boot, and React."
+                   data-pl="Po pracy eksploruję nowe wersje JDK, usługi chmurowe i własne projekty — aktualnie buduję sklep z dobrami cyfrowymi oparty na Kotlin, Spring Boot i React."></p>
+            </div>
+
+            <div class="meta-stack rv">
+                <div class="mc">
+                    <div class="mc-label" data-en="Education" data-pl="Wykształcenie"></div>
+                    <div class="mc-val"
+                         data-en="MSc · Computer Science (Internet Systems Engineering)<br>Wrocław University of Technology, 2015–2017"
+                         data-pl="Magister · Informatyka (Inżynieria Systemów Internetowych)<br>Politechnika Wrocławska, 2015–2017"></div>
+                </div>
+                <div class="mc">
+                    <div class="mc-label" data-en="Certifications" data-pl="Certyfikaty"></div>
+                    <div class="mc-val">
+                        GCP Associate Cloud Engineer<br>
+                        Oracle Certified Associate — Java SE 8
+                    </div>
+                </div>
+                <div class="mc">
+                    <div class="mc-label" data-en="Languages" data-pl="Języki"></div>
+                    <div class="mc-val">
+                        🇵🇱 Polish — Native &nbsp;·&nbsp; 🇬🇧 English — C1<br>
+                        🇩🇪 German — A1 &nbsp;·&nbsp; 🇯🇵 Japanese — A2
+                    </div>
+                </div>
+                <div class="mc">
+                    <div class="mc-label" data-en="Publication" data-pl="Publikacja"></div>
+                    <div class="mc-val">
+                        <a href="#"
+                           data-en="Java in 2022 — Upgrading to JDK 17 Smartly"
+                           data-pl="Java in 2022 — Sprytna migracja do JDK 17"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="sep">
+
+    <!-- ─── SKILLS ─────────────────────────────────────────── -->
+    <section class="wrap" id="skills">
+        <div class="sec-head rv">
+            <p class="sec-label" data-en="Tech Stack" data-pl="Technologie"></p>
+            <h2 class="sec-title"
+                data-en="Tools of the trade."
+                data-pl="Arsenał technologiczny."></h2>
+            <div class="sec-rule"></div>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="sg rv">
+                <div class="sg-title" data-en="Core Languages" data-pl="Języki programowania"></div>
+                <div class="tags">
+                    <span class="tag hi">Java 21</span>
+                    <span class="tag hi">TypeScript</span>
+                    <span class="tag hi">JavaScript</span>
+                    <span class="tag hi">HTML / CSS</span>
+                    <span class="tag">Kotlin</span>
+                    <span class="tag">Swift</span>
+                </div>
+            </div>
+
+            <div class="sg rv">
+                <div class="sg-title" data-en="Frameworks" data-pl="Frameworki"></div>
+                <div class="tags">
+                    <span class="tag hi">Spring Boot</span>
+                    <span class="tag hi">Angular + Material</span>
+                    <span class="tag hi">RESTful APIs</span>
+                    <span class="tag hi">JUnit / Mockito</span>
+                    <span class="tag">React</span>
+                    <span class="tag">Hibernate</span>
+                    <span class="tag">Electron</span>
+                    <span class="tag">SOAP</span>
+                </div>
+            </div>
+
+            <div class="sg rv">
+                <div class="sg-title" data-en="Cloud & DevOps" data-pl="Chmura i DevOps"></div>
+                <div class="tags">
+                    <span class="tag hi">Azure Cloud</span>
+                    <span class="tag hi">Kubernetes</span>
+                    <span class="tag hi">Git / GitHub</span>
+                    <span class="tag hi">Bash</span>
+                    <span class="tag">GCP</span>
+                    <span class="tag">AWS</span>
+                </div>
+            </div>
+
+            <div class="sg rv">
+                <div class="sg-title" data-en="Databases" data-pl="Bazy danych"></div>
+                <div class="tags">
+                    <span class="tag hi">Azure Cosmos DB</span>
+                    <span class="tag hi">MSSQL</span>
+                    <span class="tag">Couchbase</span>
+                    <span class="tag">MySQL</span>
+                </div>
+            </div>
+
+            <div class="sg rv">
+                <div class="sg-title" data-en="AI-Assisted Dev" data-pl="AI w pracy programisty"></div>
+                <div class="tags">
+                    <span class="tag hi">Claude / Claude Code</span>
+                    <span class="tag hi">Junie (JetBrains)</span>
+                    <span class="tag">GitHub Copilot</span>
+                </div>
+            </div>
+
+            <div class="sg rv">
+                <div class="sg-title" data-en="Environment" data-pl="Środowisko pracy"></div>
+                <div class="tags">
+                    <span class="tag hi">IntelliJ IDEA</span>
+                    <span class="tag hi">macOS</span>
+                    <span class="tag">Linux (Ubuntu)</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <hr class="sep">
+
+    <!-- ─── DOMAINS ────────────────────────────────────────── -->
+    <section class="wrap" id="domains">
+        <div class="sec-head rv">
+            <p class="sec-label" data-en="Experience Domains" data-pl="Domeny doświadczenia"></p>
+            <h2 class="sec-title"
+                data-en="Industries & contexts."
+                data-pl="Branże i konteksty."></h2>
+            <div class="sec-rule"></div>
+        </div>
+
+        <div class="domains-grid">
+            <div class="dc rv">
+                <div class="dc-icon">🔬</div>
+                <div class="dc-name" data-en="Medical & Lab IoT" data-pl="IoT medyczne i laboratoryjne"></div>
+                <div class="dc-desc" data-en="Cloud-connected platform for laboratory instruments. Azure · JDK 21 · Angular." data-pl="Platforma cloud dla instrumentów laboratoryjnych. Azure · JDK 21 · Angular."></div>
+            </div>
+            <div class="dc rv">
+                <div class="dc-icon">✈️</div>
+                <div class="dc-name" data-en="Transportation" data-pl="Transport"></div>
+                <div class="dc-desc" data-en="Real-time passenger booking & timetable microservices on GCP + Kubernetes." data-pl="Mikroserwisy rezerwacji i rozkładów jazdy w czasie rzeczywistym na GCP + Kubernetes."></div>
+            </div>
+            <div class="dc rv">
+                <div class="dc-icon">💳</div>
+                <div class="dc-name" data-en="Fintech & Banking" data-pl="Fintech i bankowość"></div>
+                <div class="dc-desc" data-en="Creditworthiness assessment, online account opening, loyalty reward systems." data-pl="Ocena zdolności kredytowej, otwieranie kont online, systemy punktów lojalnościowych."></div>
+            </div>
+            <div class="dc rv">
+                <div class="dc-icon">🚂</div>
+                <div class="dc-name" data-en="Railway Systems" data-pl="Systemy kolejowe"></div>
+                <div class="dc-desc" data-en="Country-wide station network management: products, routes, schedules." data-pl="System zarządzania krajową siecią stacji: produkty, trasy, rozkłady."></div>
+            </div>
+            <div class="dc rv">
+                <div class="dc-icon">📄</div>
+                <div class="dc-name" data-en="PDF & Document Processing" data-pl="Przetwarzanie dokumentów PDF"></div>
+                <div class="dc-desc" data-en="Distributed rendering engine for complex, configurable PDF layouts." data-pl="Rozproszony silnik renderowania złożonych, konfigurowalnych układów PDF."></div>
+            </div>
+            <div class="dc rv">
+                <div class="dc-icon">📅</div>
+                <div class="dc-name" data-en="CalDAV & Calendaring" data-pl="CalDAV i kalendarze"></div>
+                <div class="dc-desc" data-en="CalDAV server integration for iOS, macOS, and Thunderbird clients." data-pl="Integracja serwera CalDAV dla klientów iOS, macOS i Thunderbird."></div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="sep">
+
+    <!-- ─── CONTACT ────────────────────────────────────────── -->
+    <section class="wrap" id="contact">
+        <div class="sec-head rv">
+            <p class="sec-label" data-en="Contact" data-pl="Kontakt"></p>
+            <h2 class="sec-title"
+                data-en="Let's build something."
+                data-pl="Zbudujmy coś razem."></h2>
+            <div class="sec-rule"></div>
+        </div>
+
+        <div class="contact-grid">
+            <div>
+                <p class="contact-lead rv"
+                   data-en="Open to project-based collaboration, architecture consulting, code review, and long-term contracts. Feel free to reach out."
+                   data-pl="Otwarty na współpracę projektową, konsulting architektoniczny, code review i kontrakty długoterminowe. Zapraszam do kontaktu."></p>
+
+                <div class="clinks rv">
+                    <a href="mailto:szersze.piotr3@gmail.com" class="cl">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"/>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                        </svg>
+                        <div>
+                            <div class="cl-lbl">Email</div>
+                            <div class="cl-val">szersze.piotr3@gmail.com</div>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/pszerszen" target="_blank" rel="noopener" class="cl">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        <div>
+                            <div class="cl-lbl">GitHub</div>
+                            <div class="cl-val">github.com/pszerszen</div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/piotr-szerszeń-452184b0/" target="_blank" rel="noopener" class="cl">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                        <div>
+                            <div class="cl-lbl">LinkedIn</div>
+                            <div class="cl-val">Piotr Szerszeń</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Legal card -->
+            <div class="legal rv">
+                <div class="legal-name">PerunIT Piotr Szerszeń</div>
+                <div class="lr">
+                    <span class="lk">NIP</span>
+                    <span class="lv">712-323-66-89</span>
+                </div>
+                <div class="lr">
+                    <span class="lk" data-en="Location" data-pl="Siedziba"></span>
+                    <span class="lv">Wrocław, Poland</span>
+                </div>
+                <div class="lr">
+                    <span class="lk" data-en="Legal form" data-pl="Forma prawna"></span>
+                    <span class="lv" data-en="Sole proprietorship (JDG)" data-pl="Jednoosobowa działalność gospodarcza"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <span id="footer-txt"></span>
+</footer>
+<script src="script/language-switcher.js"></script>
+<script src="script/scroll-reveal.js"></script>
+
+</body>
+</html>
