@@ -97,10 +97,9 @@ header {
     text-decoration: none;
 }
 
-.logo svg {
+.logo img {
     width: 28px;
     height: 28px;
-    color: var(--gold);
     filter: drop-shadow(0 0 8px var(--gold-glow));
 }
 
@@ -579,10 +578,9 @@ main {
     transform: translateX(5px);
 }
 
-.cl svg {
+.cl img {
     width: 19px;
     height: 19px;
-    color: var(--blue);
     flex-shrink: 0;
 }
 
